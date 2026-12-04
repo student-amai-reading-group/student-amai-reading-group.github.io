@@ -6,7 +6,7 @@
       "url": "https://arxiv.org/abs/2305.18290",
       "kind": "paper",
       "date": "2026-09-06",
-      "citations": 10255
+      "citations": 11984
     },
     {
       "id": "2306.10898",
@@ -14,7 +14,7 @@
       "url": "https://arxiv.org/abs/2306.10898",
       "kind": "paper",
       "date": "2026-05-31",
-      "citations": 49
+      "citations": 53
     },
     {
       "id": "2306.12383",
@@ -22,7 +22,7 @@
       "url": "https://arxiv.org/abs/2306.12383",
       "kind": "paper",
       "date": "2026-08-23",
-      "citations": 3
+      "citations": 4
     },
     {
       "id": "2308.16017",
@@ -30,14 +30,14 @@
       "url": "https://arxiv.org/abs/2308.16017v2",
       "kind": "paper",
       "date": "2026-07-20",
-      "citations": 13
+      "citations": 15
     },
     {
       "id": "2402.03300",
       "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
       "url": "https://arxiv.org/abs/2402.03300",
       "kind": "reference",
-      "citations": 8412
+      "citations": 11638
     },
     {
       "id": "2502.19002",
@@ -45,14 +45,14 @@
       "url": "https://arxiv.org/abs/2502.19002",
       "kind": "paper",
       "date": "2026-03-22",
-      "citations": 26
+      "citations": 35
     },
     {
       "id": "2503.20783",
       "title": "Understanding R1-Zero-Like Training: A Critical Perspective",
       "url": "https://arxiv.org/abs/2503.20783",
       "kind": "reference",
-      "citations": 1261
+      "citations": 1694
     },
     {
       "id": "2504.13837",
@@ -60,7 +60,7 @@
       "url": "https://arxiv.org/abs/2504.13837",
       "kind": "paper",
       "date": "2026-05-24",
-      "citations": 996
+      "citations": 1299
     },
     {
       "id": "2505.17863",
@@ -68,7 +68,7 @@
       "url": "https://arxiv.org/abs/2505.17863",
       "kind": "paper",
       "date": "2026-03-15",
-      "citations": 26
+      "citations": 29
     },
     {
       "id": "2506.14245",
@@ -76,7 +76,7 @@
       "url": "https://arxiv.org/abs/2506.14245",
       "kind": "paper",
       "date": "2026-06-14",
-      "citations": 252
+      "citations": 325
     },
     {
       "id": "2507.14805",
@@ -84,7 +84,7 @@
       "url": "https://arxiv.org/abs/2507.14805",
       "kind": "paper",
       "date": "2026-03-29",
-      "citations": 95
+      "citations": 125
     },
     {
       "id": "2510.13651",
@@ -92,7 +92,7 @@
       "url": "https://arxiv.org/abs/2510.13651",
       "kind": "paper",
       "date": "2026-03-08",
-      "citations": 16
+      "citations": 21
     },
     {
       "id": "2603.08371",
@@ -100,7 +100,7 @@
       "url": "https://arxiv.org/abs/2603.08371v1",
       "kind": "paper",
       "date": "2026-03-22",
-      "citations": 2
+      "citations": 8
     },
     {
       "id": "2603.22117",
@@ -108,7 +108,15 @@
       "url": "https://arxiv.org/abs/2603.22117",
       "kind": "paper",
       "date": "2026-07-27",
-      "citations": 12
+      "citations": 17
+    },
+    {
+      "id": "2611.31608",
+      "title": "Instance-Dependent Bandit Convex Optimization in One Dimension",
+      "url": "https://arxiv.org/abs/2611.31608",
+      "kind": "paper",
+      "date": "2026-06-28",
+      "citations": 1
     }
   ],
   "edges": [
@@ -135,6 +143,11 @@
     {
       "a": "2503.20783",
       "b": "2402.03300",
+      "kind": "cites"
+    },
+    {
+      "a": "2611.31608",
+      "b": "2306.12383",
       "kind": "cites"
     },
     {
